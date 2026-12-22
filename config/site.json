@@ -1,6 +1,6 @@
 {
   "site_name": "PulseTech",
-  "base_url": "https://pulsetech-demo.example.com",
-  "github_pages_subpath": "",
+  "base_url": "https://harryacosta.github.io/trending-hub",
+  "github_pages_subpath": "/trending-hub",
   "analytics_debug": true
 }
