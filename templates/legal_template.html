@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="{{lang}}" data-root-prefix="../" data-page-category="legal">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{page_title}} | {{site_name}}</title>
+  <meta name="description" content="{{page_title}} — {{site_name}}">
+  <link rel="canonical" href="{{canonical_url}}">
+  {{hreflang_tags}}
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="./index.html"><span class="brand-dot"></span> {{site_name}}</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        {{nav_links}}
+      </nav>
+      <div class="header-controls">
+        <div class="lang-switcher" aria-label="Language switcher">
+          {{lang_switcher}}
+        </div>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="{{theme_toggle}}">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding:2rem 1.25rem 3rem;">
+    <article class="article-container" style="max-width:840px;margin:0 auto;">
+      <h1>{{page_title}}</h1>
+      <div class="article-body">
+        {{page_body}}
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">{{footer_copyright}}</p>
+      <nav class="footer-links" aria-label="Legal navigation">
+        {{footer_legal_links}}
+      </nav>
+    </div>
+  </footer>
+
+  <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite">
+    <p class="cookie-text">{{cookie_text}}</p>
+    <div class="cookie-actions">
+      <button id="cookie-essential" class="btn-secondary" type="button">{{cookie_essential}}</button>
+      <button id="cookie-accept" class="btn-primary" type="button">{{cookie_accept}}</button>
+    </div>
+  </div>
+
+  <script src="../js/analytics.js" defer></script>
+  <script src="../js/app.js" defer></script>
+</body>
+</html>

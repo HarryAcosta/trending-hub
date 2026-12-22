@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PulseTech — Select Language</title>
+  <meta name="description" content="PulseTech Multilingual Tech & Gadgets Magazine in English, Spanish, and French.">
+  <link rel="alternate" hreflang="en" href="./en/index.html">
+  <link rel="alternate" hreflang="es" href="./es/index.html">
+  <link rel="alternate" hreflang="fr" href="./fr/index.html">
+  <link rel="alternate" hreflang="x-default" href="./en/index.html">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script>
+    (function () {
+      var supported = ["en", "es", "fr"];
+      var saved = localStorage.getItem("pulsetech_lang");
+      var browserLang = (navigator.language || "en").toLowerCase().slice(0, 2);
+      var target = supported.indexOf(saved) !== -1 ? saved : (supported.indexOf(browserLang) !== -1 ? browserLang : "en");
+      if (!window.location.search.includes("choose=1")) {
+        window.location.replace("./" + target + "/index.html");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <main class="container" style="min-height:100vh;display:flex;align-items:center;justify-content:center;">
+    <section class="widget" style="max-width:480px;width:100%;text-align:center;padding:2.5rem 2rem;">
+      <div class="brand-logo" style="justify-content:center;margin-bottom:0.75rem;">
+        <span class="brand-dot"></span> PulseTech
+      </div>
+      <p style="color:var(--text-muted);margin-bottom:1.5rem;">Choose your preferred language / Elige tu idioma / Choisissez votre langue</p>
+      <div style="display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;">
+        <a class="btn-primary" href="./en/index.html" onclick="localStorage.setItem('pulsetech_lang','en')">English (EN)</a>
+        <a class="btn-primary" href="./es/index.html" onclick="localStorage.setItem('pulsetech_lang','es')">Español (ES)</a>
+        <a class="btn-primary" href="./fr/index.html" onclick="localStorage.setItem('pulsetech_lang','fr')">Français (FR)</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

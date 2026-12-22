@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="{{lang}}" data-root-prefix="../" data-page-category="home">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{site_name}} — {{site_tagline}}</title>
+  <meta name="description" content="{{site_description}}">
+  <link rel="canonical" href="{{canonical_url}}">
+  {{hreflang_tags}}
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{site_name}} — {{site_tagline}}">
+  <meta property="og:description" content="{{site_description}}">
+  <meta property="og:url" content="{{canonical_url}}">
+  <meta property="og:locale" content="{{locale}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{site_name}} — {{site_tagline}}">
+  <meta name="twitter:description" content="{{site_description}}">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script type="application/ld+json">
+  {{json_ld}}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="./index.html"><span class="brand-dot"></span> {{site_name}}</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        {{nav_links}}
+      </nav>
+      <div class="header-controls">
+        <div class="search-box">
+          <input type="search" id="site-search" placeholder="{{search_placeholder}}" data-no-results="{{search_no_results}}" aria-label="{{search_placeholder}}">
+          <div id="search-results" class="search-results-dropdown"></div>
+        </div>
+        <div class="lang-switcher" aria-label="Language switcher">
+          {{lang_switcher}}
+        </div>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="{{theme_toggle}}">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    {{hero_html}}
+
+    <!-- AD_SLOT: top_leaderboard -->
+    <div class="ad-slot ad-slot-leaderboard" data-ad-location="top_leaderboard" data-ad-label="{{ad_label}}" data-reveal></div>
+
+    <div class="section-header" id="articles" data-reveal>
+      <h2 class="section-title">{{latest_articles}}</h2>
+      <div class="filter-pills">
+        <button class="filter-pill active" data-filter="all" type="button">{{all_categories}}</button>
+        {{category_filter_pills}}
+      </div>
+    </div>
+
+    <section class="bento-grid">
+      {{article_grid_html}}
+    </section>
+
+    <section class="home-secondary-grid" data-reveal>
+      <div class="widget">
+        <h3 class="widget-title">{{popular_articles}}</h3>
+        <ol class="popular-list">
+          {{popular_list_html}}
+        </ol>
+      </div>
+
+      <div class="widget">
+        <h3 class="widget-title">{{newsletter_title}}</h3>
+        <p style="font-size:0.9rem;color:var(--text-muted);margin:0 0 1rem;">{{newsletter_desc}}</p>
+        <form id="newsletter-form" class="newsletter-form">
+          <input type="email" required placeholder="{{newsletter_placeholder}}" aria-label="{{newsletter_placeholder}}">
+          <button class="btn-primary" style="width:100%;" type="submit">{{newsletter_button}}</button>
+          <div id="newsletter-feedback" class="newsletter-feedback">{{newsletter_success}}</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">{{footer_copyright}}</p>
+      <nav class="footer-links" aria-label="Legal navigation">
+        {{footer_legal_links}}
+      </nav>
+    </div>
+  </footer>
+
+  <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite">
+    <p class="cookie-text">{{cookie_text}}</p>
+    <div class="cookie-actions">
+      <button id="cookie-essential" class="btn-secondary" type="button">{{cookie_essential}}</button>
+      <button id="cookie-accept" class="btn-primary" type="button">{{cookie_accept}}</button>
+    </div>
+  </div>
+
+  <script src="../js/ads.js" defer></script>
+  <script src="../js/analytics.js" defer></script>
+  <script src="../js/app.js" defer></script>
+</body>
+</html>

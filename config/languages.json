@@ -1,0 +1,38 @@
+{
+  "site_name": "PulseTech",
+  "base_url": "https://pulsetech-demo.example.com",
+  "default_lang": "en",
+  "languages": {
+    "en": {
+      "code": "en",
+      "name": "English",
+      "short": "EN",
+      "hreflang": "en",
+      "locale": "en_US",
+      "dir": "ltr"
+    },
+    "es": {
+      "code": "es",
+      "name": "Español",
+      "short": "ES",
+      "hreflang": "es",
+      "locale": "es_ES",
+      "dir": "ltr"
+    },
+    "fr": {
+      "code": "fr",
+      "name": "Français",
+      "short": "FR",
+      "hreflang": "fr",
+      "locale": "fr_FR",
+      "dir": "ltr"
+    }
+  },
+  "categories": [
+    "ai-tech",
+    "gadgets",
+    "smart-home",
+    "wearables",
+    "guides"
+  ]
+}
